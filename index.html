@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanshu Singh | CSE & Product Design Portfolio</title>
+    <meta name="description" content="Portfolio of Priyanshu Singh, a 3rd-year Computer Science and Engineering student specializing in Product Design and E-commerce UX. Tailored for Snapdeal Product Design Intern.">
+    <!-- Google Fonts: Syne (Futuristic/Wide) & Plus Jakarta Sans (Clean/Modern Interface) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor Glow spotlight -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>P<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#playground" class="nav-link">Playground</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <canvas id="particleCanvas" class="hero-canvas"></canvas>
+            <div class="grid-overlay"></div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container fade-in-up">
+                        <span class="badge">
+                            <span class="badge-dot"></span> Available for Snapdeal Design Internship
+                        </span>
+                    </div>
+                    
+                    <h2 class="hero-greeting fade-in-up">Hi, my name is</h2>
+                    
+                    <!-- Single-line name for font animation -->
+                    <h1 class="hero-title fade-in-up" id="animatedName">
+                        <span class="glitch-text" data-text="PRIYANSHU">PRIYANSHU</span>
+                    </h1>
+                    
+                    <h3 class="hero-subtitle fade-in-up">I design digital interfaces & build interactive products.</h3>
+                    
+                    <p class="hero-description fade-in-up">
+                        I am a 3rd-year Computer Science & Engineering student combining engineering logic with human-centered product design. I design high-converting e-commerce experiences and design systems.
+                    </p>
+                    
+                    <div class="hero-buttons fade-in-up">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="#playground" class="btn btn-secondary">
+                            <span>Play E-com Game</span>
+                            <i data-lucide="play"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual fade-in-up">
+                    <div class="interactive-card">
+                        <div class="card-header">
+                            <div class="window-dot red"></div>
+                            <div class="window-dot yellow"></div>
+                            <div class="window-dot green"></div>
+                            <span class="window-title">designer_profile.json</span>
+                        </div>
+                        <div class="card-body">
+                            <pre><code class="language-json">{
+  <span class="json-key">"name"</span>: <span class="json-val">"Priyanshu Singh"</span>,
+  <span class="json-key">"role"</span>: <span class="json-val">"Product Design Intern"</span>,
+  <span class="json-key">"skills"</span>: [
+    <span class="json-val">"UI/UX & Figma Design Systems"</span>,
+    <span class="json-val">"E-commerce Flow Optimization"</span>,
+    <span class="json-val">"AI-first Product Prototyping"</span>
+  ],
+  <span class="json-key">"location"</span>: <span class="json-val">"India"</span>,
+  <span class="json-key">"status"</span>: <span class="json-val">"Seeking Snapdeal Internship"</span>,
+  <span class="json-key">"hobbies"</span>: [<span class="json-val">"UX Audits"</span>, <span class="json-val">"Motion Design"</span>, <span class="json-val">"Gaming"</span>]
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="scroll-down">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <span class="scroll-mouse">
+                        <span class="scroll-wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">01 / Profile</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text scroll-reveal">
+                        <p class="paragraph-large">
+                            As a 3rd-year Computer Science student, I operate at the bridge between technical implementation and creative product design. I believe e-commerce products should not only run fast but feel intuitive, delightful, and highly accessible.
+                        </p>
+                        <p>
+                            My engineering background gives me a unique advantage as a product designer: I design interfaces with a deep understanding of code constraints, state logic, and layout feasibility. I structure components in Figma with the same modular hierarchy that I use when writing code, making developer handoffs seamless.
+                        </p>
+                        
+                        <!-- Mini Timeline -->
+                        <div class="timeline-container">
+                            <h4 class="timeline-heading">Academic & Design Journey</h4>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Year 1 (Fundamentals)</span>
+                                    <h5>Logic & Algorithms</h5>
+                                    <p>Learnt C/C++, object-oriented programming, and discrete structures. Developed a strong foundation in structural problem solving.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Year 2 (Development)</span>
+                                    <h5>Full-Stack & UX Exploration</h5>
+                                    <p>Built responsive web applications. Mastered CSS Grid/Flexbox, JavaScript state mechanics, and discovered my passion for UI/UX design.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item active">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Year 3 (Current / Specialization)</span>
+                                    <h5>E-commerce UX & Design Systems</h5>
+                                    <p>Focusing on design system architecture, conversion rate optimization (CRO), interactive mini-games, and preparing for product design internships at scale.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-stats scroll-reveal">
+                        <div class="stat-card">
+                            <div class="stat-num" data-target="3">3rd</div>
+                            <div class="stat-lbl">Year CSE & Design Student</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num" data-target="15">15+</div>
+                            <div class="stat-lbl">Designs & Projects Completed</div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-num" data-target="6.41">6.41</div>
+                            <div class="stat-lbl">CGPA Academic Standing</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">02 / Expertise</span>
+                    <h2 class="section-title">Technical & Design Skills</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Design & Prototyping -->
+                    <div class="skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="pen-tool" class="category-icon"></i>
+                            <h3>Design & Prototyping</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Figma & Design Systems</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>High-fidelity Prototyping</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>UI/UX Design</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Wireframing & User Flows</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Engineering -->
+                    <div class="skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="layout" class="category-icon"></i>
+                            <h3>Frontend Engineering</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 / CSS3 (Grid & Flex)</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript (ES6+)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js & Tailwind</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Micro-interactions & CSS Motion</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Core Tech & DB -->
+                    <div class="skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="code-2" class="category-icon"></i>
+                            <h3>Core Tech & Databases</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C / C++ (Data Structures)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js / Express</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MongoDB & SQL</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product & Research -->
+                    <div class="skill-category scroll-reveal">
+                        <div class="category-header">
+                            <i data-lucide="compass" class="category-icon"></i>
+                            <h3>Product & Research</h3>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>User Research & Persona Mapping</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Usability Testing (A/B Testing)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git / GitHub Versioning</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>AI-assisted UX Research (synthesizers)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">03 / Works</span>
+                    <h2 class="section-title">Case Studies & Designs</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card scroll-reveal">
+                        <div class="project-img-wrapper">
+                            <div class="project-pattern pattern-one">
+                                <div class="pattern-elements"></div>
+                                <span class="pattern-text">Defence Portal</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="proj-tag">UI Architecture</span>
+                                <span class="proj-tag">Information Design</span>
+                                <span class="proj-tag">Tactical UX</span>
+                            </div>
+                            <h3 class="project-title">DefenShield Command Portal</h3>
+                            <p class="project-desc">
+                                User interface design and frontend architecture for a secure tactical command portal. Developed low-latency dashboard interfaces, optimized critical communication flows, and refined dense visual tables to support high-pressure situational awareness.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/PriyanshuSingh0404/Defence-portal" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i> Code Repository
+                                </a>
+                                <a href="https://defence-portal-dun.vercel.app/" target="_blank" class="project-link demo-link" aria-label="Live Demo">
+                                    <i data-lucide="external-link"></i> Live Portal
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card scroll-reveal">
+                        <div class="project-img-wrapper">
+                            <div class="project-pattern pattern-two">
+                                <div class="pattern-elements"></div>
+                                <span class="pattern-text">EcoCycle UX</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="proj-tag">Service Design</span>
+                                <span class="proj-tag">Consumer Flows</span>
+                                <span class="proj-tag">Logistics UX</span>
+                            </div>
+                            <h3 class="project-title">EcoCycle Waste Management System</h3>
+                            <p class="project-desc">
+                                End-to-end service design and user portal for local waste logistics. Structured clean scheduling calendars, interactive route map modules, and custom dispatch forms that simplify coordinator and consumer scheduling interactions.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Yukta233/Waste-Management-" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i> Code Repository
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card scroll-reveal">
+                        <div class="project-img-wrapper">
+                            <div class="project-pattern pattern-three">
+                                <div class="pattern-elements"></div>
+                                <span class="pattern-text">EduMVC Hub</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="proj-tag">HCI & Learning</span>
+                                <span class="proj-tag">UX Architecture</span>
+                                <span class="proj-tag">MVC Design</span>
+                            </div>
+                            <h3 class="project-title">EduMVC Online Group Study Hub</h3>
+                            <p class="project-desc">
+                                User experience architecture and directory platform for digital virtual classrooms. Mapped cooperative whiteboard entry routes, structured profile dashboard grids, and integrated task calendars to reduce remote screen fatigue.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Yukta233/MVC-Online-group-study" target="_blank" class="project-link" aria-label="GitHub Repository">
+                                    <i data-lucide="github"></i> Code Repository
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- E-com Gamification Playground -->
+        <section id="playground" class="section playground-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">04 / Gamification Prototype</span>
+                    <h2 class="section-title">E-commerce Play & Win</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="playground-intro">
+                    <p>In e-commerce product design, **gamification** is a critical driver for user retention, daily active usage (DAU), and click-through rates. Below is a live, custom-coded **Spin the Wheel** rewards widget that simulates interactive promotional events used on Snapdeal.</p>
+                </div>
+
+                <div class="game-container scroll-reveal">
+                    <div class="wheel-wrapper">
+                        <!-- Wheel indicator arrow -->
+                        <div class="wheel-arrow"></div>
+                        <!-- Canvas or CSS Wheel -->
+                        <div class="wheel-circle" id="wheelCircle">
+                            <div class="wheel-segment" style="--i:0; --color:#e11d48;"><span>Free Shipping</span></div>
+                            <div class="wheel-segment" style="--i:1; --color:#06070a;"><span>TRY AGAIN</span></div>
+                            <div class="wheel-segment" style="--i:2; --color:#0891b2;"><span>15% OFF coupon</span></div>
+                            <div class="wheel-segment" style="--i:3; --color:#06070a;"><span>50 Coins</span></div>
+                            <div class="wheel-segment" style="--i:4; --color:#e11d48;"><span>BOGO Deal</span></div>
+                            <div class="wheel-segment" style="--i:5; --color:#06070a;"><span>Try Again</span></div>
+                            <div class="wheel-segment" style="--i:6; --color:#0891b2;"><span>50% OFF Deal</span></div>
+                            <div class="wheel-segment" style="--i:7; --color:#06070a;"><span>200 Coins</span></div>
+                        </div>
+                        <!-- Spin Button -->
+                        <button class="spin-btn" id="spinBtn">SPIN</button>
+                    </div>
+
+                    <div class="game-results">
+                        <h3>Reward Console</h3>
+                        <div class="console-box">
+                            <p class="console-text" id="consoleText">Click the "SPIN" button to test the e-commerce reward flow prototype.</p>
+                            <div class="coupon-box" id="couponBox" style="display: none;">
+                                <span class="coupon-label">YOUR COUPON:</span>
+                                <span class="coupon-code" id="couponCode">SNAPDEAL15</span>
+                                <button class="copy-btn" id="copyBtn" aria-label="Copy Coupon"><i data-lucide="copy" style="width: 16px; height: 16px;"></i></button>
+                            </div>
+                        </div>
+                        <div class="design-notes">
+                            <h5>Design Rationale:</h5>
+                            <ul>
+                                <li>**Loss Aversion**: Interspersing rewards with "Try Again" segments creates engagement anticipation (variable ratio reinforcement schedule).</li>
+                                <li>**Micro-interactions**: Smooth rotational ease-out deceleration coupled with scale-up popups makes the transaction feel tangible and rewarding.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">05 / Contact</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info scroll-reveal">
+                        <h3 class="contact-title">Let's build products that impact millions.</h3>
+                        <p class="contact-text">
+                            I am actively seeking design and frontend opportunities, specifically the Product Design Intern role at Snapdeal. Let's connect to discuss my portfolio, case studies, or design thinking.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-detail-content">
+                                    <span>Email Me</span>
+                                    <a href="mailto:priyanshu.7c@gmail.com">priyanshu.7c@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-detail-content">
+                                    <span>Location</span>
+                                    <p>Campus, CSE Department, India</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/Priyanshu-7c" target="_blank" class="social-icon" aria-label="GitHub Profile">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn Profile">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter Profile">
+                                <i data-lucide="twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper scroll-reveal">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" id="name" name="name" class="form-control" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-control" required placeholder="john@example.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form-control" required placeholder="Design Intern Application">
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" rows="5" class="form-control" required placeholder="Hi Priyanshu, we would like to interview you for the Snapdeal Product Design Intern role..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                                <span>Send Message</span>
+                                <i data-lucide="send"></i>
+                            </button>
+                            
+                            <div class="form-status" id="formStatus"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#" class="logo">
+                    <span class="logo-accent">&lt;</span>P<span class="logo-accent">/&gt;</span>
+                </a>
+                <p class="footer-tagline">CSE Student & Product Designer</p>
+            </div>
+            
+            <div class="footer-center">
+                <p>&copy; 2026 Priyanshu Singh. All rights reserved.</p>
+            </div>
+            
+            <div class="footer-right"></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
