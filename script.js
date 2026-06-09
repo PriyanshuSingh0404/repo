@@ -231,7 +231,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-link');
 
+    let isScrolling = false;
     window.addEventListener('scroll', () => {
+        if (!isScrolling) {
+            window.requestAnimationFrame(() => {
+                highlightNavigation();
+                isScrolling = false;
+            });
+            isScrolling = true;
+        }
+    });
+
+    function highlightNavigation() {
         let currentSectionId = '';
         const scrollPosition = window.scrollY + 200;
 
@@ -249,7 +260,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 link.classList.add('active');
             }
         });
-    });
+    }
 
     // 9. Floating Background Canvas Particle Nodes
     const canvas = document.getElementById('particleCanvas');
@@ -259,7 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
         let height = canvas.height = canvas.offsetHeight;
         
         let particles = [];
-        const maxParticles = width < 768 ? 35 : 80;
+        const maxParticles = width < 768 ? 20 : 45;
         let mouse = { x: null, y: null, radius: 120 };
         
         window.addEventListener('mousemove', (e) => {
