@@ -330,10 +330,9 @@ body {
     letter-spacing: 1px;
 }
 
-/* --- Font Animation Targets --- */
 .hero-title {
     font-family: var(--font-heading);
-    font-size: clamp(3rem, 12vw, 6.2rem);
+    font-size: clamp(1.8rem, 11vw, 6.2rem);
     font-weight: 800;
     line-height: 0.95;
     margin-bottom: 20px;
@@ -1539,5 +1538,45 @@ body {
         width: 60px;
         height: 60px;
         font-size: 0.75rem;
+    }
+    .interactive-card pre {
+        white-space: pre-wrap;
+        word-break: break-all;
+    }
+    .card-body {
+        padding: 16px;
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .wheel-wrapper {
+        width: 250px;
+        height: 250px;
+    }
+    .wheel-circle {
+        width: 230px;
+        height: 230px;
+    }
+    .wheel-segment span {
+        left: 10px;
+        top: 24px;
+        font-size: 0.46rem;
+        width: 80px;
+    }
+    .spin-btn {
+        width: 52px;
+        height: 52px;
+        font-size: 0.7rem;
+    }
+    .game-container {
+        padding: 20px 12px;
+        gap: 30px;
+    }
+    .console-box {
+        padding: 16px;
+    }
+    .section-title {
+        font-size: 1.8rem;
     }
 }
